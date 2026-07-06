@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillCraft Calculator - Modern & Responsive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background"></div>
+    
+    <!-- Main Calculator Container -->
+    <main class="calculator-container">
+        <!-- Theme Toggle -->
+        <div class="theme-toggle">
+            <button id="themeBtn" class="theme-btn" aria-label="Toggle dark/light mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+
+        <!-- Calculator Wrapper -->
+        <div class="calculator" id="calculator">
+            <!-- Display Screen -->
+            <div class="display-screen">
+                <input 
+                    type="text" 
+                    id="display" 
+                    class="display" 
+                    placeholder="0" 
+                    readonly 
+                    aria-label="Calculator display showing current calculation"
+                >
+                <div class="history-display" id="historyDisplay" aria-label="Previous calculation history"></div>
+            </div>
+
+            <!-- Button Grid -->
+            <div class="buttons-grid">
+                <!-- Row 1: Functions -->
+                <button class="btn btn-function" id="btnAC" aria-label="Clear all">AC</button>
+                <button class="btn btn-function" id="btnDel" aria-label="Delete last digit">DEL</button>
+                <button class="btn btn-function" id="btnPercent" aria-label="Percentage">%</button>
+                <button class="btn btn-operator" id="btnDivide" aria-label="Division">÷</button>
+
+                <!-- Row 2: Advanced Functions -->
+                <button class="btn btn-function" id="btnSqrt" aria-label="Square root">√</button>
+                <button class="btn btn-function" id="btnSquare" aria-label="Square">x²</button>
+                <button class="btn btn-function" id="btnReciprocal" aria-label="Reciprocal">1/x</button>
+                <button class="btn btn-operator" id="btnMultiply" aria-label="Multiplication">×</button>
+
+                <!-- Row 3: Numbers 7, 8, 9 -->
+                <button class="btn btn-number" id="btn7" aria-label="Number 7">7</button>
+                <button class="btn btn-number" id="btn8" aria-label="Number 8">8</button>
+                <button class="btn btn-number" id="btn9" aria-label="Number 9">9</button>
+                <button class="btn btn-operator" id="btnMinus" aria-label="Subtraction">−</button>
+
+                <!-- Row 4: Numbers 4, 5, 6 -->
+                <button class="btn btn-number" id="btn4" aria-label="Number 4">4</button>
+                <button class="btn btn-number" id="btn5" aria-label="Number 5">5</button>
+                <button class="btn btn-number" id="btn6" aria-label="Number 6">6</button>
+                <button class="btn btn-operator" id="btnPlus" aria-label="Addition">+</button>
+
+                <!-- Row 5: Numbers 1, 2, 3 -->
+                <button class="btn btn-number" id="btn1" aria-label="Number 1">1</button>
+                <button class="btn btn-number" id="btn2" aria-label="Number 2">2</button>
+                <button class="btn btn-number" id="btn3" aria-label="Number 3">3</button>
+                <button class="btn btn-equals" id="btnEquals" aria-label="Calculate result">=</button>
+
+                <!-- Row 6: Zero, Decimal, Toggle Sign -->
+                <button class="btn btn-number btn-zero" id="btn0" aria-label="Number 0">0</button>
+                <button class="btn btn-function" id="btnDecimal" aria-label="Decimal point">.</button>
+                <button class="btn btn-function" id="btnToggleSign" aria-label="Toggle positive/negative">+/−</button>
+            </div>
+
+            <!-- Memory & History Controls -->
+            <div class="controls-section">
+                <div class="memory-controls">
+                    <button class="btn btn-small" id="btnMC" aria-label="Memory clear">MC</button>
+                    <button class="btn btn-small" id="btnMR" aria-label="Memory recall">MR</button>
+                    <button class="btn btn-small" id="btnMPlus" aria-label="Memory add">M+</button>
+                    <button class="btn btn-small" id="btnMMinus" aria-label="Memory subtract">M−</button>
+                </div>
+                <button class="btn btn-small" id="btnCopy" aria-label="Copy result">Copy</button>
+                <button class="btn btn-small" id="btnSound" aria-label="Toggle sound effects">🔊</button>
+            </div>
+        </div>
+
+        <!-- History Panel -->
+        <div class="history-panel" id="historyPanel">
+            <div class="history-header">
+                <h3>History</h3>
+                <button class="btn-close" id="btnCloseHistory" aria-label="Close history panel">×</button>
+            </div>
+            <div class="history-list" id="historyList">
+                <p class="empty-history">No calculations yet</p>
+            </div>
+            <button class="btn btn-small" id="btnClearHistory" aria-label="Clear calculation history">Clear All</button>
+        </div>
+
+        <!-- History Toggle Button -->
+        <button class="history-toggle" id="btnHistory" aria-label="Toggle history panel" title="View calculation history">
+            📋
+        </button>
+    </main>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
